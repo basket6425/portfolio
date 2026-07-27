@@ -6,3 +6,6 @@ Thumbs.db
 # CV editable source & Office temp files — never publish (only the sanitized PDF is public)
 *.docx
 ~$*
+
+# original Claude Design export — kept locally, not published
+Portfolio.dc.html
