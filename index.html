@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julien Annen — Portfolio</title>
+<meta name="description" content="Ingénieur logiciel — C#, Java, Python, Kotlin, TypeScript et PHP. 21 projets, du CLI aux chatbots IA en local.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#"><span class="logo-slash">/</span>Julien Annen</a>
+  <nav class="site-nav">
+    <a href="#about" data-i18n="nav.about">À propos</a>
+    <a href="#skills" data-i18n="nav.skills">Compétences</a>
+    <a href="#experience" data-i18n="nav.experience">Expérience</a>
+    <a href="#projects" data-i18n="nav.projects">Projets</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button id="lang-fr" type="button">FR</button>
+    <button id="lang-en" type="button">EN</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="badge"><span class="badge-dot"></span><span data-i18n="available">Disponible pour projets</span></div>
+  <h1><span data-i18n="heroTitleA">Des logiciels </span><span class="accent" data-i18n="heroTitleB">propres et durables.</span></h1>
+  <p class="hero-sub" data-i18n="heroSub">21 projets, du jeu Unity aux chatbots IA en local. C#, Java, Python, Kotlin, Dart, TypeScript et PHP.</p>
+  <div class="hero-ctas">
+    <a class="btn btn-primary" href="#projects" data-i18n="ctaProjects">Voir les projets</a>
+    <a class="btn btn-secondary" href="assets/CV_final-portfolio.pdf" download="CV-light.pdf"><span data-i18n="ctaCv">Télécharger le CV</span> ↓</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-value">21</div><div class="stat-label" data-i18n="statProjects">Projets</div></div>
+    <div class="stat"><div class="stat-value">9</div><div class="stat-label" data-i18n="statLangs">Langages</div></div>
+    <div class="stat"><div class="stat-value">8+</div><div class="stat-label" data-i18n="statYears">Années</div></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="section-label" data-i18n="nav.about">À propos</div>
+    <p class="about-body" data-i18n="aboutBody">Ingénieur logiciel curieux et rigoureux. J’aime décortiquer un problème, choisir la bonne abstraction et livrer du code lisible. De la ligne de commande aux API web, je construis des outils qui durent.</p>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="section-label" data-i18n="nav.skills">Compétences</div>
+  <div class="skills-grid" id="skills-grid"></div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="section-label" data-i18n="nav.experience">Expérience</div>
+  <div class="experience-list" id="experience-list"></div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="projects-inner">
+    <div class="projects-head">
+      <div class="section-label" data-i18n="nav.projects">Projets</div>
+      <button class="see-all" id="toggle-projects" type="button" aria-expanded="false">
+        <span data-i18n="seeAllMore">Voir les 21 projets</span> <span class="see-all-arrow">→</span>
+      </button>
+    </div>
+    <div class="projects-grid" id="projects-grid"></div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="project-modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close">×</button>
+    <div class="modal-shot" id="modal-shot"></div>
+    <div class="modal-body">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <span class="modal-year" id="modal-year"></span>
+      </div>
+      <div class="modal-context" id="modal-context"></div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-section-label" data-i18n="modalStack">Technologies</div>
+      <div class="modal-stack" id="modal-stack"></div>
+      <a class="modal-link" id="modal-link" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer" id="contact">
+  <h2 data-i18n="contactTitle">Travaillons ensemble.</h2>
+  <p data-i18n="contactSub">Ouvert aux opportunités et aux collaborations.</p>
+  <div class="footer-links">
+    <a class="footer-chip footer-chip-primary" href="mailto:juju.annen@gmail.com">juju.annen@gmail.com</a>
+    <a class="footer-chip" href="https://github.com/basket6425" target="_blank" rel="noopener noreferrer">github.com/basket6425</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

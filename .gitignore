@@ -1,0 +1,8 @@
+.claude/
+*.log
+Thumbs.db
+.DS_Store
+
+# CV editable source & Office temp files — never publish (only the sanitized PDF is public)
+*.docx
+~$*

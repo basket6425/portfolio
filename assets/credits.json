@@ -1,0 +1,116 @@
+{
+  "coconutwebsite": {
+    "source": "own screenshot of coconut-it.ch",
+    "license": "own project"
+  },
+  "musicmaker": {
+    "query": "music notebook",
+    "photo_id": "5070012",
+    "source": "https://www.pexels.com/photo/5070012/",
+    "license": "Pexels License (free to use)"
+  },
+  "lolaichat": {
+    "query": "artificial intelligence",
+    "photo_id": "8386437",
+    "source": "https://www.pexels.com/photo/8386437/",
+    "license": "Pexels License (free to use)"
+  },
+  "lolmanager": {
+    "source": "own game screenshot (LoL Manager welcome screen)",
+    "license": "own project"
+  },
+  "meteoplus": {
+    "query": "dramatic clouds",
+    "photo_id": "29355703",
+    "source": "https://www.pexels.com/photo/29355703/",
+    "license": "Pexels License (free to use)"
+  },
+  "ne128": {
+    "source": "own Unity screenshot (classroom scene)",
+    "license": "own project"
+  },
+  "providedservices": {
+    "query": "business handshake",
+    "photo_id": "33175650",
+    "source": "https://www.pexels.com/photo/33175650/",
+    "license": "Pexels License (free to use)"
+  },
+  "interactivwebcam": {
+    "query": "hand gesture",
+    "photo_id": "7723826",
+    "source": "https://www.pexels.com/photo/7723826/",
+    "license": "Pexels License (free to use)"
+  },
+  "screamkong": {
+    "source": "project asset (assets/images/Mockup2x.png)",
+    "license": "own project asset"
+  },
+  "cinearc": {
+    "query": "cinema seats",
+    "photo_id": "7991321",
+    "source": "https://www.pexels.com/photo/7991321/",
+    "license": "Pexels License (free to use)"
+  },
+  "poi": {
+    "query": "map travel",
+    "photo_id": "8828417",
+    "source": "https://www.pexels.com/photo/8828417/",
+    "license": "Pexels License (free to use)"
+  },
+  "dailydo": {
+    "query": "running shoes",
+    "photo_id": "260044",
+    "source": "https://www.pexels.com/photo/260044/",
+    "license": "Pexels License (free to use)"
+  },
+  "flutterproject": {
+    "query": "colorful bird",
+    "photo_id": "12568037",
+    "source": "https://www.pexels.com/photo/12568037/",
+    "license": "Pexels License (free to use)"
+  },
+  "pacman": {
+    "query": "retro arcade",
+    "photo_id": "30512715",
+    "source": "https://www.pexels.com/photo/30512715/",
+    "license": "Pexels License (free to use)"
+  },
+  "virtualclass": {
+    "query": "video call laptop",
+    "photo_id": "8512178",
+    "source": "https://www.pexels.com/photo/8512178/",
+    "license": "Pexels License (free to use)"
+  },
+  "avl": {
+    "query": "data center server",
+    "photo_id": "37730212",
+    "source": "https://www.pexels.com/photo/37730212/",
+    "license": "Pexels License (free to use)"
+  },
+  "coconut": {
+    "query": "watching movie",
+    "photo_id": "8273630",
+    "source": "https://www.pexels.com/photo/8273630/",
+    "license": "Pexels License (free to use)"
+  },
+  "mathspe": {
+    "query": "math equations",
+    "photo_id": "6238068",
+    "source": "https://www.pexels.com/photo/6238068/",
+    "license": "Pexels License (free to use)"
+  },
+  "terrabattle": {
+    "query": "topographic map",
+    "photo_id": "29806465",
+    "source": "https://www.pexels.com/photo/29806465/",
+    "license": "Pexels License (free to use)"
+  },
+  "rymemo": {
+    "source": "project mockup (doc/maquettes/rymemo_maquette_front.jpg)",
+    "license": "own work — Annen & Nouidri"
+  },
+  "coconutstudio": {
+    "source": "Coconut brand logo (logoCoconutTransparent.png) on branded panel",
+    "license": "own brand asset"
+  }
+}
