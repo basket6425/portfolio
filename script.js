@@ -11,7 +11,7 @@ const I18N = {
     ctaProjects: 'Voir les projets',
     ctaCv: 'Télécharger le CV',
     available: 'Disponible pour projets',
-    aboutBody: 'Ingénieur logiciel diplômé de la HE-Arc Neuchâtel, à la recherche d’un premier poste en développement. Curieux et rigoureux, j’aime décortiquer un problème, choisir la bonne abstraction et livrer du code lisible. J’ai aussi co-fondé Coconut, un petit studio de développement. De la ligne de commande aux API web, je construis des outils qui durent.',
+    aboutBody: 'Ingénieur logiciel diplômé de la HE-Arc Neuchâtel, à la recherche d’un premier poste en développement. Curieux et rigoureux, j’aime décortiquer un problème, choisir la bonne abstraction et livrer du code lisible. Je fais actuellement mon service civil au PV-Lab de l’EPFL, où je maintiens et fais évoluer une plateforme de monitoring photovoltaïque, et je développe en freelance avec un collègue (Coconut). De la ligne de commande aux API web, je construis des outils qui durent.',
     seeAllMore: 'Voir les 21 projets',
     seeAllLess: 'Réduire',
     contactTitle: 'Travaillons ensemble.',
@@ -35,7 +35,7 @@ const I18N = {
     ctaProjects: 'View projects',
     ctaCv: 'Download CV',
     available: 'Open to work',
-    aboutBody: 'A software engineer with a degree from HE-Arc Neuchâtel, looking for a first developer position. Curious and rigorous, I like breaking a problem down, picking the right abstraction and shipping readable code. I also co-founded Coconut, a small development studio. From command line to web APIs, I build tools that last.',
+    aboutBody: 'A software engineer with a degree from HE-Arc Neuchâtel, looking for a first developer position. Curious and rigorous, I like breaking a problem down, picking the right abstraction and shipping readable code. I am currently doing my civilian service at EPFL’s PV-Lab, where I maintain and extend a photovoltaic monitoring platform, and I work as a freelance developer with a colleague (Coconut). From command line to web APIs, I build tools that last.',
     seeAllMore: 'View all 21 projects',
     seeAllLess: 'Show less',
     contactTitle: 'Let’s work together.',
@@ -52,7 +52,7 @@ const I18N = {
 const SKILLS = [
   { name: { fr: 'Langages', en: 'Languages' }, items: ['C#', 'Java', 'Python', 'Kotlin', 'Dart', 'PHP', 'JavaScript', 'TypeScript', 'SQL'] },
   { name: { fr: 'Frameworks', en: 'Frameworks' }, items: ['Unity', 'Spring Boot', 'Django', 'Flask', 'Laravel', 'Vue.js', 'React', 'Electron'] },
-  { name: { fr: 'Outils', en: 'Tools' }, items: ['Git', 'Docker', 'CI/CD', 'Blockchain', 'LangChain'] },
+  { name: { fr: 'Outils', en: 'Tools' }, items: ['Git', 'Docker', 'Kubernetes', 'GitLab CI/CD', 'Grafana', 'PostgreSQL', 'Raspberry Pi', 'Arduino', 'Blockchain', 'LangChain'] },
 ];
 
 const STRIPES = [
@@ -114,10 +114,10 @@ function buildShot(p, isModal) {
 const PROJECTS = [
   {
     id: 'coconutstudio', featured: false, year: '2026', icon: 'invoice',
-    title: { fr: 'Coconut Studio', en: 'Coconut Studio' },
+    title: { fr: 'Coconut — Portail client', en: 'Coconut — Client Portal' },
     desc: { fr: 'Portail métier qui suit un client du premier contact jusqu’à la facture : devis, projets, jalons et factures en PDF.', en: 'Business portal tracking a client from first contact to final invoice: quotes, projects, milestones and PDF invoices.' },
-    context: { fr: 'Studio IT indépendant co-fondé à Neuchâtel avec Timoteo Piaget', en: 'Independent IT studio co-founded in Neuchâtel with Timoteo Piaget' },
-    long: { fr: 'Outil interne du studio Coconut couvrant tout le cycle client : demandes entrantes, catalogue de prestations, génération de devis et factures en PDF envoyés par email, suivi de projets avec jalons, et maintenances. Le back-end est en PHP natif (sans framework) avec authentification par sessions et hachage Argon2id ; le front-end utilise React chargé directement dans le navigateur (sans bundler). La base MySQL est partagée avec le site vitrine public.', en: 'Coconut’s internal tool covering the full client lifecycle: incoming requests, a service catalog, PDF quote and invoice generation sent by email, project tracking with milestones, and maintenance follow-up. The back-end is framework-free PHP with session-based auth and Argon2id hashing; the front-end runs React loaded directly in the browser (no bundler). The MySQL database is shared with the public showcase site.' },
+    context: { fr: 'Activité freelance menée à Neuchâtel avec Timoteo Piaget', en: 'Freelance work in Neuchâtel with Timoteo Piaget' },
+    long: { fr: 'Outil interne de Coconut, mon activité freelance, couvrant tout le cycle client : demandes entrantes, catalogue de prestations, génération de devis et factures en PDF envoyés par email, suivi de projets avec jalons, et maintenances. Le back-end est en PHP natif (sans framework) avec authentification par sessions et hachage Argon2id ; le front-end utilise React chargé directement dans le navigateur (sans bundler). La base MySQL est partagée avec le site vitrine public.', en: 'The internal tool of Coconut, my freelance activity, covering the full client lifecycle: incoming requests, a service catalog, PDF quote and invoice generation sent by email, project tracking with milestones, and maintenance follow-up. The back-end is framework-free PHP with session-based auth and Argon2id hashing; the front-end runs React loaded directly in the browser (no bundler). The MySQL database is shared with the public showcase site.' },
     tags: ['PHP', 'React', 'MySQL'],
     stack: ['PHP 8.1+ (sans framework)', 'React 18', 'MySQL/MariaDB', 'PHPMailer', 'DomPDF', 'Argon2id'],
   },
@@ -125,8 +125,8 @@ const PROJECTS = [
     id: 'coconutwebsite', featured: true, year: '2026', icon: 'globe',
     title: { fr: 'Coconut — Site vitrine', en: 'Coconut — Showcase Site' },
     desc: { fr: 'Site vitrine avec formulaire de devis sécurisé : anti-spam, rate limiting et emails automatiques.', en: 'Showcase site with a secure quote-request form: anti-spam, rate limiting and automatic emails.' },
-    context: { fr: 'Studio IT indépendant co-fondé à Neuchâtel avec Timoteo Piaget', en: 'Independent IT studio co-founded in Neuchâtel with Timoteo Piaget' },
-    long: { fr: 'Vitrine publique du studio Coconut avec visuels 3D interactifs et formulaire de demande de devis. L’API PHP applique une validation stricte, un anti-spam par honeypot, un rate limiting par IP et des en-têtes de sécurité, avec confirmation par email au client et notification à l’équipe. Les leads collectés alimentent ensuite le portail interne Coconut Studio.', en: 'Coconut’s public showcase site with interactive 3D visuals and a quote-request form. The PHP API enforces strict validation, honeypot anti-spam, per-IP rate limiting and security headers, sending a confirmation email to the client and a notification to the team. Collected leads then feed into the internal Coconut Studio portal.' },
+    context: { fr: 'Activité freelance menée à Neuchâtel avec Timoteo Piaget', en: 'Freelance work in Neuchâtel with Timoteo Piaget' },
+    long: { fr: 'Vitrine publique de Coconut avec visuels 3D interactifs et formulaire de demande de devis. L’API PHP applique une validation stricte, un anti-spam par honeypot, un rate limiting par IP et des en-têtes de sécurité, avec confirmation par email au client et notification à l’équipe. Les leads collectés alimentent ensuite le portail client Coconut.', en: 'Coconut’s public showcase site with interactive 3D visuals and a quote-request form. The PHP API enforces strict validation, honeypot anti-spam, per-IP rate limiting and security headers, sending a confirmation email to the client and a notification to the team. Collected leads then feed into the Coconut client portal.' },
     tags: ['PHP', 'React', 'Sécurité'],
     stack: ['PHP 8.1+', 'React 18 (in-browser)', 'MySQL/MariaDB', 'PDO', 'model-viewer (3D)'],
     link: { type: 'site', url: 'https://coconut-it.ch' },
@@ -322,11 +322,19 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    period: '2026',
-    role: { fr: 'Co-fondateur — Coconut (indépendant)', en: 'Co-founder — Coconut (freelance)' },
+    period: 'Nov 2026 — Jan 2027',
+    role: { fr: 'Ingénieur logiciel (service civil) — PV-Lab, EPFL Neuchâtel', en: 'Software engineer (civilian service) — PV-Lab, EPFL Neuchâtel' },
     detail: {
-      fr: 'Studio de développement lancé en indépendant avec un associé. Conception d’un site vitrine avec formulaire de devis sécurisé et d’un portail interne de gestion (clients, devis et factures PDF, projets).',
-      en: 'A development studio launched as a freelancer with a partner. Built a showcase site with a secure quote form and an internal management portal (clients, PDF quotes and invoices, projects).',
+      fr: 'Maintenance et évolution de la plateforme de monitoring photovoltaïque du laboratoire : infrastructure (Kubernetes, Docker, GitLab CI/CD), bases de données, sécurité et nouvelles fonctionnalités du dashboard. Vérification des calculs scientifiques, suivi des demandes des utilisateurs et intégration d’un nouveau site photovoltaïque avec ses modules. Développement en Python, sur un Raspberry Pi relié à un Arduino, du logiciel d’un appareil de mesure de réflexion angulaire : mesure sur l’ensemble des angles par rapport au faisceau incident, rapports et comparaisons.',
+      en: 'Maintaining and extending the lab’s photovoltaic monitoring platform: infrastructure (Kubernetes, Docker, GitLab CI/CD), databases, security and new dashboard features. Checking the scientific calculations, handling user requests and adding a new PV site with its modules. Building in Python, on a Raspberry Pi connected to an Arduino, the software for an angular reflectance measurement device: measurements across all angles relative to the incident beam, reports and comparisons.',
+    },
+  },
+  {
+    period: '2026',
+    role: { fr: 'Développeur freelance — Coconut', en: 'Freelance developer — Coconut' },
+    detail: {
+      fr: 'Activité freelance menée avec un collègue, pour de vrais clients. Conception d’un site vitrine avec formulaire de devis sécurisé et d’un portail de gestion client (demandes, devis et factures PDF, projets). Relation client de bout en bout : besoins, solutions, devis et facturation.',
+      en: 'Freelance work with a colleague, for real clients. Built a showcase site with a secure quote form and a client management portal (requests, PDF quotes and invoices, projects). End-to-end client relationship: needs, solutions, quotes and invoicing.',
     },
   },
   {
